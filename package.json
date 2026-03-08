@@ -1,0 +1,39 @@
+{
+  "name": "@makeshkumar/mcp-xl-reader",
+  "version": "1.0.5",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "prepublishOnly": "npm run build"
+  },
+  "bin": {
+    "mcp-xl-reader": "dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "keywords": [
+    "mcp",
+    "model context protocol",
+    "excel",
+    "xlsx",
+    "ai",
+    "claude",
+    "tools",
+    "workbook"
+  ],
+  "author": "Makesh Kumar",
+  "license": "MIT",
+  "description": "An MCP server to read, search, and update local Excel (.xlsx) files. Create new workbooks with reference path support.",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.27.1",
+    "exceljs": "^4.4.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.3.5",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}
